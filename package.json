@@ -1,0 +1,21 @@
+{
+  "name": "pokedex-ricardo-avanzado",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Nivel 3 del proyecto final: Pokédex en React + Vite con ganchos propios, contexto, paginación, favoritos y evoluciones",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "vista": "vite preview",
+    "empaquetar": "node scripts/empaquetar.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}
